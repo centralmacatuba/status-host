@@ -41,11 +41,11 @@
     "icon": "https://icons.duckduckgo.com/ip3/status.host.centralmacatuba.qzz.io.ico",
     "slug": "status",
     "status": "up",
-    "uptime": "6.14%",
+    "uptime": "6.13%",
     "uptimeDay": "0.00%",
     "uptimeWeek": "0.00%",
     "uptimeMonth": "1.38%",
-    "uptimeYear": "6.14%",
+    "uptimeYear": "6.13%",
     "time": 0,
     "timeDay": 0,
     "timeWeek": 0,
@@ -53,7 +53,7 @@
     "timeYear": 0,
     "dailyMinutesDown": {
       "2026-10-11": 301,
-      "2026-12-23": 1262,
+      "2026-12-23": 1371,
       "2026-12-22": 1440,
       "2026-12-21": 1440,
       "2026-12-20": 1440,
@@ -193,10 +193,10 @@
     "url": "ftpupload.net",
     "icon": "https://icons.duckduckgo.com/ip3/null.ico",
     "slug": "ftpupload-ftp",
-    "status": "up",
+    "status": "down",
     "uptime": "99.71%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "99.79%",
+    "uptimeDay": "99.96%",
+    "uptimeWeek": "99.78%",
     "uptimeMonth": "99.95%",
     "uptimeYear": "99.71%",
     "time": 0,
@@ -206,7 +206,8 @@
     "timeYear": 0,
     "dailyMinutesDown": {
       "2026-10-11": 301,
-      "2026-12-22": 22
+      "2026-12-22": 22,
+      "2026-12-23": 1
     }
   },
   {
@@ -226,7 +227,7 @@
     "timeMonth": 0,
     "timeYear": 0,
     "dailyMinutesDown": {
-      "2026-12-23": 1262,
+      "2026-12-23": 1371,
       "2026-12-22": 1440,
       "2026-12-21": 1440,
       "2026-12-20": 1440,
@@ -336,7 +337,7 @@
     "timeMonth": 0,
     "timeYear": 0,
     "dailyMinutesDown": {
-      "2026-12-23": 1262,
+      "2026-12-23": 1371,
       "2026-12-22": 1440,
       "2026-12-21": 1440,
       "2026-12-20": 1440,
@@ -418,7 +419,7 @@
     "slug": "mofh-ns1",
     "status": "up",
     "uptime": "99.35%",
-    "uptimeDay": "95.18%",
+    "uptimeDay": "96.97%",
     "uptimeWeek": "94.88%",
     "uptimeMonth": "98.34%",
     "uptimeYear": "99.35%",
