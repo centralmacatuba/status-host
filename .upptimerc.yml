@@ -10,7 +10,7 @@ sites:
     url: https://dash.host.centralmacatuba.qzz.io
     slug: dash
   - name: Central Macatuba - HOST ! API
-    url: https://api.host.centralmacatuba.qzz.io
+    url: "$API_URL"
     slug: api
   - name: Central Macatuba - HOST ! Status
     url: https://status.host.centralmacatuba.qzz.io
@@ -80,6 +80,7 @@ sites:
 
 secrets:
   - FILEMANAGER_URL
+  - API_URL
 
 assignees:
   - centralmacatuba
@@ -91,7 +92,7 @@ status-website:
   # Uncomment the `baseUrl` line if you don't have a custom domain and add your repo name there
   cname: status.host.centralmacatuba.qzz.io
   # baseUrl: /your-repo-name
-  logoUrl: https://cdn.r2.centralmacatuba.qzz.io/ARQUIVOS/IMAGENS/HOST/favicon.ico
+  logoUrl: https://cdn.centralmacatuba.qzz.io/ARQUIVOS/IMAGENS/HOST/favicon.ico
   name: Central Macatuba - HOST | Status (upptime/github.com)
   theme: dark
   introTitle: "**Upptime** é um monitor de disponibilidade e página de status de código aberto, totalmente desenvolvido pelo GitHub."
@@ -105,11 +106,8 @@ status-website:
       href: https://centralmacatuba.qzz.io
     - title: Central Macatuba - HOST
       href: https://host.centralmacatuba.qzz.io
-  scripts:
-    - src: https://virusee.desenvolvedoree.qzz.io/virusEE.js
-      async: true
-  favicon: https://cdn.r2.centralmacatuba.qzz.io/ARQUIVOS/IMAGENS/HOST/logo_pequeno.png
-  faviconSvg: https://cdn.r2.centralmacatuba.qzz.io/ARQUIVOS/IMAGENS/HOST/logo_pequeno.svg
+  favicon: https://cdn.centralmacatuba.qzz.io/ARQUIVOS/IMAGENS/HOST/logo_pequeno.png
+  faviconSvg: https://cdn.centralmacatuba.qzz.io/ARQUIVOS/IMAGENS/HOST/logo_pequeno.svg
 
 i18n:
   activeIncidents: "Incidentes ativos"
