@@ -77,6 +77,14 @@ sites:
     url: ns5.byet.org
     port: 53
     slug: mofh-ns5
+  - name: MyOwnFreeHost (MOFH) - Painel da revenda
+    url: https://panel.myownfreehost.net
+    slug: mofh-panel
+  - name: Central Macatuba - HOST ! FTP
+    check: "tcp-ping"
+    url: ftp.hosting.centralmacatuba.qzz.io
+    port: 21
+    slug: ftp
 
 secrets:
   - FILEMANAGER_URL
