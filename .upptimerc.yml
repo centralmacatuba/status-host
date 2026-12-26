@@ -9,9 +9,9 @@ sites:
   - name: Central Macatuba - HOST ! Dashboard
     url: https://dash.host.centralmacatuba.qzz.io
     slug: dash
-#  - name: Central Macatuba - HOST ! API
-#    url: https://api.host.centralmacatuba.qzz.io
-#    slug: api
+  - name: Central Macatuba - HOST ! API
+    url: https://api.host.centralmacatuba.qzz.io
+    slug: api
   - name: Central Macatuba - HOST ! Status
     url: https://status.host.centralmacatuba.qzz.io
     slug: status
@@ -40,12 +40,18 @@ sites:
   - name: FTPUpload - Web 
     url: $FILEMANAGER_URL
     slug: ftpupload-web
+    expectedStatusCodes:
+      - 200
+      - 403
   - name: Softaculous
-    url: https://sv1.scriptinstall.rocks:2083/cpsess2698793550/frontend/jupiter/softaculous/index.live.php
+    url: https://sv1.scriptinstall.rocks:2083/frontend/jupiter/softaculous/index.live.php
     slug: softaculous
   - name: PhpMyAdmin
     url: https://php-myadmin.net
     slug: phpmyadmin
+    expectedStatusCodes:
+      - 200
+      - 401
   - name: MyOwnFreeHost (MOFH) / Byet.Host - NS1
     check: "tcp-ping"
     url: ns1.byet.org
@@ -74,7 +80,6 @@ sites:
 
 secrets:
   - FILEMANAGER_URL
-  - PHP_MYADMIN_URL
 
 assignees:
   - centralmacatuba
@@ -151,7 +156,7 @@ i18n:
   overallUptimeTitle: "Tempo de atividade geral"
   averageResponseTime: "Tempo de resposta médio: $TIMEms"
   averageResponseTimeTitle: "Resposta média"
-  sevelDayResponseTime: "Tempo de resposta de 7 dias"
+  sevenDayResponseTime: "Tempo de resposta de 7 dias"
   responseTimeMs: "Tempo de resposta (ms)"
   loading: "Carregando"
   navGitHub: "GitHub"
@@ -180,4 +185,3 @@ commitMessages:
   graphsUpdate: ":bento: Atualizar gráficos [skip ci] [upptime];"
   commitAuthorName: "Desenvolvedor EE - BOT"
   commitAuthorEmail: "bot@desenvolvedoree.qzz.io"
-  User-Agent: "centralmacatuba"
