@@ -62,7 +62,7 @@
     "slug": "status",
     "status": "up",
     "uptime": "10.05%",
-    "uptimeDay": "98.19%",
+    "uptimeDay": "97.75%",
     "uptimeWeek": "52.27%",
     "uptimeMonth": "13.41%",
     "uptimeYear": "10.05%",
@@ -151,7 +151,7 @@
       "2026-10-12": 316,
       "2026-12-27": 17,
       "2026-12-29": 11,
-      "2026-12-30": 15
+      "2026-12-30": 22
     }
   },
   {
@@ -219,11 +219,11 @@
     "url": "ftpupload.net",
     "icon": "https://icons.duckduckgo.com/ip3/null.ico",
     "slug": "ftpupload-ftp",
-    "status": "down",
+    "status": "up",
     "uptime": "99.65%",
-    "uptimeDay": "98.21%",
-    "uptimeWeek": "99.05%",
-    "uptimeMonth": "99.73%",
+    "uptimeDay": "97.77%",
+    "uptimeWeek": "98.99%",
+    "uptimeMonth": "99.72%",
     "uptimeYear": "99.65%",
     "time": 0,
     "timeDay": 0,
@@ -238,7 +238,7 @@
       "2026-12-26": 21,
       "2026-12-27": 17,
       "2026-12-29": 11,
-      "2026-12-30": 15
+      "2026-12-30": 22
     }
   },
   {
@@ -249,8 +249,8 @@
     "status": "up",
     "uptime": "4.72%",
     "uptimeDay": "100.00%",
-    "uptimeWeek": "52.94%",
-    "uptimeMonth": "13.56%",
+    "uptimeWeek": "53.00%",
+    "uptimeMonth": "13.58%",
     "uptimeYear": "4.72%",
     "time": 0,
     "timeDay": 0,
@@ -362,8 +362,8 @@
     "status": "up",
     "uptime": "4.72%",
     "uptimeDay": "100.00%",
-    "uptimeWeek": "52.94%",
-    "uptimeMonth": "13.56%",
+    "uptimeWeek": "53.00%",
+    "uptimeMonth": "13.58%",
     "uptimeYear": "4.72%",
     "time": 0,
     "timeDay": 0,
@@ -571,12 +571,12 @@
     "url": "ftp.hosting.centralmacatuba.qzz.io",
     "icon": "https://icons.duckduckgo.com/ip3/null.ico",
     "slug": "ftp",
-    "status": "down",
-    "uptime": "99.37%",
-    "uptimeDay": "99.05%",
-    "uptimeWeek": "99.37%",
-    "uptimeMonth": "99.37%",
-    "uptimeYear": "99.37%",
+    "status": "up",
+    "uptime": "99.25%",
+    "uptimeDay": "98.62%",
+    "uptimeWeek": "99.25%",
+    "uptimeMonth": "99.25%",
+    "uptimeYear": "99.25%",
     "time": 0,
     "timeDay": 0,
     "timeWeek": 0,
@@ -586,7 +586,7 @@
       "2026-12-26": 7,
       "2026-12-27": 13,
       "2026-12-29": 7,
-      "2026-12-30": 7
+      "2026-12-30": 14
     }
   }
 ]
