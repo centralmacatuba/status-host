@@ -62,8 +62,8 @@
     "slug": "status",
     "status": "up",
     "uptime": "9.73%",
-    "uptimeDay": "98.94%",
-    "uptimeWeek": "48.06%",
+    "uptimeDay": "98.49%",
+    "uptimeWeek": "48.07%",
     "uptimeMonth": "12.44%",
     "uptimeYear": "9.73%",
     "time": 0,
@@ -151,7 +151,7 @@
       "2026-10-12": 316,
       "2026-12-27": 17,
       "2026-12-29": 11,
-      "2026-12-30": 4
+      "2026-12-30": 11
     }
   },
   {
@@ -219,12 +219,12 @@
     "url": "ftpupload.net",
     "icon": "https://icons.duckduckgo.com/ip3/null.ico",
     "slug": "ftpupload-ftp",
-    "status": "down",
-    "uptime": "99.66%",
-    "uptimeDay": "98.95%",
-    "uptimeWeek": "99.15%",
-    "uptimeMonth": "99.76%",
-    "uptimeYear": "99.66%",
+    "status": "up",
+    "uptime": "99.65%",
+    "uptimeDay": "98.51%",
+    "uptimeWeek": "99.09%",
+    "uptimeMonth": "99.74%",
+    "uptimeYear": "99.65%",
     "time": 0,
     "timeDay": 0,
     "timeWeek": 0,
@@ -238,7 +238,7 @@
       "2026-12-26": 21,
       "2026-12-27": 17,
       "2026-12-29": 11,
-      "2026-12-30": 4
+      "2026-12-30": 11
     }
   },
   {
@@ -247,11 +247,11 @@
     "icon": "https://icons.duckduckgo.com/ip3/null.ico",
     "slug": "ftpupload-web",
     "status": "up",
-    "uptime": "4.35%",
+    "uptime": "4.36%",
     "uptimeDay": "100.00%",
-    "uptimeWeek": "48.62%",
-    "uptimeMonth": "12.57%",
-    "uptimeYear": "4.35%",
+    "uptimeWeek": "48.69%",
+    "uptimeMonth": "12.58%",
+    "uptimeYear": "4.36%",
     "time": 0,
     "timeDay": 0,
     "timeWeek": 0,
@@ -360,11 +360,11 @@
     "icon": "https://icons.duckduckgo.com/ip3/php-myadmin.net.ico",
     "slug": "phpmyadmin",
     "status": "up",
-    "uptime": "4.35%",
+    "uptime": "4.36%",
     "uptimeDay": "100.00%",
-    "uptimeWeek": "48.62%",
-    "uptimeMonth": "12.57%",
-    "uptimeYear": "4.35%",
+    "uptimeWeek": "48.69%",
+    "uptimeMonth": "12.58%",
+    "uptimeYear": "4.36%",
     "time": 0,
     "timeDay": 0,
     "timeWeek": 0,
@@ -571,12 +571,12 @@
     "url": "ftp.hosting.centralmacatuba.qzz.io",
     "icon": "https://icons.duckduckgo.com/ip3/null.ico",
     "slug": "ftp",
-    "status": "down",
-    "uptime": "99.45%",
-    "uptimeDay": "99.51%",
-    "uptimeWeek": "99.45%",
-    "uptimeMonth": "99.45%",
-    "uptimeYear": "99.45%",
+    "status": "up",
+    "uptime": "99.32%",
+    "uptimeDay": "99.07%",
+    "uptimeWeek": "99.32%",
+    "uptimeMonth": "99.32%",
+    "uptimeYear": "99.32%",
     "time": 0,
     "timeDay": 0,
     "timeWeek": 0,
@@ -586,7 +586,7 @@
       "2026-12-26": 7,
       "2026-12-27": 13,
       "2026-12-29": 7,
-      "2026-12-30": 0
+      "2026-12-30": 7
     }
   }
 ]
