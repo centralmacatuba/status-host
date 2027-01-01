@@ -40,12 +40,12 @@
     "url": "$API_URL",
     "icon": "https://icons.duckduckgo.com/ip3/null.ico",
     "slug": "api",
-    "status": "down",
-    "uptime": "99.83%",
-    "uptimeDay": "99.98%",
-    "uptimeWeek": "99.83%",
-    "uptimeMonth": "99.83%",
-    "uptimeYear": "99.83%",
+    "status": "up",
+    "uptime": "99.63%",
+    "uptimeDay": "98.90%",
+    "uptimeWeek": "99.63%",
+    "uptimeMonth": "99.63%",
+    "uptimeYear": "99.63%",
     "time": 0,
     "timeDay": 0,
     "timeWeek": 0,
@@ -53,7 +53,7 @@
     "timeYear": 0,
     "dailyMinutesDown": {
       "2026-12-26": 13,
-      "2027-01-01": 0
+      "2027-01-01": 16
     }
   },
   {
@@ -63,7 +63,7 @@
     "slug": "status",
     "status": "up",
     "uptime": "11.81%",
-    "uptimeDay": "99.24%",
+    "uptimeDay": "98.15%",
     "uptimeWeek": "76.13%",
     "uptimeMonth": "15.61%",
     "uptimeYear": "11.81%",
@@ -154,7 +154,7 @@
       "2026-12-29": 11,
       "2026-12-30": 22,
       "2026-12-31": 11,
-      "2027-01-01": 0
+      "2027-01-01": 16
     }
   },
   {
@@ -251,11 +251,11 @@
     "icon": "https://icons.duckduckgo.com/ip3/null.ico",
     "slug": "ftpupload-web",
     "status": "up",
-    "uptime": "6.72%",
+    "uptime": "6.73%",
     "uptimeDay": "100.00%",
-    "uptimeWeek": "76.96%",
-    "uptimeMonth": "15.80%",
-    "uptimeYear": "6.72%",
+    "uptimeWeek": "77.12%",
+    "uptimeMonth": "15.84%",
+    "uptimeYear": "6.73%",
     "time": 0,
     "timeDay": 0,
     "timeWeek": 0,
@@ -364,11 +364,11 @@
     "icon": "https://icons.duckduckgo.com/ip3/php-myadmin.net.ico",
     "slug": "phpmyadmin",
     "status": "up",
-    "uptime": "6.72%",
+    "uptime": "6.73%",
     "uptimeDay": "100.00%",
-    "uptimeWeek": "76.96%",
-    "uptimeMonth": "15.80%",
-    "uptimeYear": "6.72%",
+    "uptimeWeek": "77.12%",
+    "uptimeMonth": "15.84%",
+    "uptimeYear": "6.73%",
     "time": 0,
     "timeDay": 0,
     "timeWeek": 0,
