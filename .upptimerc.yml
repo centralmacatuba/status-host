@@ -91,7 +91,7 @@ secrets:
   - API_URL
 
 assignees:
-  - centralmacatuba
+  - centralmacatubaBOT
   - desenvolvedor-ee
   - desenvolvedoree-bot
     
