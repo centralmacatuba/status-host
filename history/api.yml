@@ -1,7 +1,7 @@
 url: $API_URL
-status: down
-code: 429
-responseTime: 91
-lastUpdated: 2027-01-01T00:01:00.050Z
+status: up
+code: 200
+responseTime: 47260
+lastUpdated: 2027-01-01T00:16:53.218Z
 startTime: 2026-12-26T14:43:18.754Z
 generator: Upptime <https://github.com/upptime/upptime>
