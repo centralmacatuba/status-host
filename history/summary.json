@@ -63,8 +63,8 @@
     "slug": "status",
     "status": "up",
     "uptime": "13.00%",
-    "uptimeDay": "99.20%",
-    "uptimeWeek": "92.81%",
+    "uptimeDay": "99.16%",
+    "uptimeWeek": "92.82%",
     "uptimeMonth": "19.45%",
     "uptimeYear": "13.00%",
     "time": 0,
@@ -155,7 +155,7 @@
       "2026-12-30": 22,
       "2026-12-31": 11,
       "2027-01-01": 16,
-      "2027-01-02": 11
+      "2027-01-02": 12
     }
   },
   {
@@ -163,10 +163,10 @@
     "url": "https://cpanel.hosting.centralmacatuba.qzz.io",
     "icon": "https://icons.duckduckgo.com/ip3/cpanel.hosting.centralmacatuba.qzz.io.ico",
     "slug": "cpanel",
-    "status": "down",
+    "status": "up",
     "uptime": "98.55%",
-    "uptimeDay": "99.20%",
-    "uptimeWeek": "99.89%",
+    "uptimeDay": "99.17%",
+    "uptimeWeek": "99.88%",
     "uptimeMonth": "98.30%",
     "uptimeYear": "98.55%",
     "time": 0,
@@ -180,7 +180,7 @@
       "2026-12-04": 435,
       "2026-12-03": 122,
       "2026-12-09": 177,
-      "2027-01-02": 11
+      "2027-01-02": 12
     }
   },
   {
@@ -188,9 +188,9 @@
     "url": "ns1.host.centralmacatuba.qzz.io",
     "icon": "https://icons.duckduckgo.com/ip3/null.ico",
     "slug": "ns1",
-    "status": "down",
+    "status": "up",
     "uptime": "99.99%",
-    "uptimeDay": "99.33%",
+    "uptimeDay": "99.29%",
     "uptimeWeek": "99.90%",
     "uptimeMonth": "99.98%",
     "uptimeYear": "99.99%",
@@ -208,10 +208,10 @@
     "url": "ns2.host.centralmacatuba.qzz.io",
     "icon": "https://icons.duckduckgo.com/ip3/null.ico",
     "slug": "ns2",
-    "status": "down",
+    "status": "up",
     "uptime": "99.99%",
-    "uptimeDay": "99.42%",
-    "uptimeWeek": "99.92%",
+    "uptimeDay": "99.39%",
+    "uptimeWeek": "99.91%",
     "uptimeMonth": "99.98%",
     "uptimeYear": "99.99%",
     "time": 0,
@@ -220,7 +220,7 @@
     "timeMonth": 0,
     "timeYear": 0,
     "dailyMinutesDown": {
-      "2027-01-02": 8
+      "2027-01-02": 9
     }
   },
   {
@@ -259,7 +259,7 @@
     "status": "up",
     "uptime": "8.08%",
     "uptimeDay": "100.00%",
-    "uptimeWeek": "93.92%",
+    "uptimeWeek": "93.93%",
     "uptimeMonth": "19.71%",
     "uptimeYear": "8.08%",
     "time": 0,
@@ -372,7 +372,7 @@
     "status": "up",
     "uptime": "8.08%",
     "uptimeDay": "100.00%",
-    "uptimeWeek": "93.92%",
+    "uptimeWeek": "93.93%",
     "uptimeMonth": "19.71%",
     "uptimeYear": "8.08%",
     "time": 0,
@@ -509,10 +509,10 @@
     "url": "ns3.byet.org",
     "icon": "https://icons.duckduckgo.com/ip3/null.ico",
     "slug": "mofh-ns3",
-    "status": "down",
+    "status": "up",
     "uptime": "100.00%",
-    "uptimeDay": "99.98%",
-    "uptimeWeek": "100.00%",
+    "uptimeDay": "99.95%",
+    "uptimeWeek": "99.99%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
     "time": 0,
@@ -521,7 +521,7 @@
     "timeMonth": 0,
     "timeYear": 0,
     "dailyMinutesDown": {
-      "2027-01-02": 0
+      "2027-01-02": 1
     }
   },
   {
